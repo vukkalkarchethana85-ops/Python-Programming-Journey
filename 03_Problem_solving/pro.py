@@ -171,3 +171,112 @@ count=0
 for i in items:
     count+=i[2]
     print('Count of prducts:',count)
+    
+#3.PROBLEM STATEMENT
+# 1. Display the order ID and food name.
+# 2. Count the number of delivered orders.
+# 3. Calculate the total revenue from delivered orders only.
+# 4. Display the names of pending orders.
+orders = [
+    (101, "Pizza", 250, "Delivered"),
+    (102, "Burger", 120, "Pending"),
+    (103, "Biryani", 200, "Delivered"),
+    (104, "Sandwich", 100, "Cancelled"),
+    (105, "Pasta", 180, "Pending")
+]
+for i in orders:
+    print('Order ID: ',i[0])
+    print('Food Name: ',i[1])
+    
+
+Delivered = 0
+cost=0
+for i in orders:
+    if i[3] == "Delivered":
+        Delivered += 1
+        cost+=i[2]
+print("No of delivered orders:", Delivered)
+print('Cost of delivered order: ',cost)
+
+Pending=0
+
+for i in orders:
+    if i[3]=='Pending':
+        Pending+=1
+        print('Pending orders: ',i[1])
+        
+#4.PROBLEM STATEMENT    
+# Your tasks:
+# 1. Display each book name.
+# 2. Calculate available copies for each book.
+# 3. Count how many books have zero available copies.
+# 4. Calculate the total available copies across all books.
+
+# Each tuple contains:
+# - Book name
+# - Total copies
+# - Borrowed copies
+
+books = [
+    ("Python", 5, 2),
+    ("Java", 3, 3),
+    ("SQL", 8, 1),
+    ("HTML", 4, 4),
+    ("C++", 6, 2)
+]
+for i in books:
+    print('Book name: ',i[0])
+    
+avaliable=0
+for i in books:
+    if i[0]=='Python':
+        avaliable=i[1]-i[2]
+        print('available python copies: ',avaliable)
+        
+    elif i[0]=='Java':
+        avaliable=i[1]-i[2]
+        print('avalable java copies: ',avaliable)
+        
+    elif i[0]=='SQL':
+            avaliable=i[1]-i[2]
+            print('avalable sql copies: ',avaliable)
+            
+    elif i[0]=='HTML':
+            avaliable=i[1]-i[2]
+            print('avalable html copies: ',avaliable)
+            
+    elif i[0]=='C++':
+            avaliable=i[1]-i[2]
+            print('avaliable c++ copies: ',avaliable)
+            
+
+count=0
+for i in books:
+    avaliable1=i[1]-i[2]
+    if avaliable1==0:
+        count+=1
+print('Total no of zeros available copes:',count)
+        
+count=0
+for i in books:
+    if i[0]=='Python':
+        avaliable=i[1]-i[2]
+        count+=avaliable
+       
+    elif i[0]=='Java':
+        avaliable=i[1]-i[2]
+        count+=avaliable
+        
+    elif i[0]=='SQL':
+            avaliable=i[1]-i[2]
+            count+=avaliable
+            
+    elif i[0]=='HTML':
+            avaliable=i[1]-i[2]
+            count+=avaliable
+           
+    elif i[0]=='C++':
+            avaliable=i[1]-i[2]
+            count+=avaliable
+    
+print('Total copies: ',count)       
