@@ -39,3 +39,25 @@ for i in range(5):
         else:
             print("*", end=" ")
     print()
+    
+#NUMBER TRIANGLE
+for i in range(5):
+    for j in range(i+1):
+        print(j+1,end=' ')
+    print()
+
+for i in range(5):
+    for j in range(i+1):
+        print(i+1,end=' ')
+    print()
+
+            
+for i in range(5):
+    for j in range(i + 1):
+        print(i + j + 1, end=" ")
+    print()
+    
+for i in range(5):
+    for j in range(i+1):
+        print(i+1-j,end=' ')
+    print()
