@@ -280,3 +280,93 @@ for i in books:
             count+=avaliable
     
 print('Total copies: ',count)       
+
+#5TH PROBLEM SOLVING
+# Your tasks:
+# 1. Display every student's name and marks.
+# 2. Count how many students passed (marks >= 40).
+# 3. Count how many students failed (marks < 40).
+# 4. Calculate the average marks of all students.
+# 5. Find the student who scored the highest marks.
+students = [
+    ("Alice", 85),
+    ("Bob", 35),
+    ("Charlie", 92),
+    ("David", 45),
+    ("Eva", 67)
+]
+passed_student=0
+failed_student=0
+total_marks=0
+highest_marks=0
+highest_scored_student=' '
+for i in students:
+    student_name=i[0]
+    student_marks=i[1]
+    print("student name: ",student_name)
+    print("student marks: ",student_marks)
+    total_marks+=i[1]
+    
+    if student_marks>=40:
+        passed_student+=1
+    else:
+        failed_student+=1    
+               
+    if i[1]>highest_marks:
+        highest_marks=i[1]
+        highest_scored_student=i[0]
+avg_marks=total_marks/len(students)
+print('total no of passed student: ',passed_student)
+print('total no of failed student: ',failed_student)
+print('total average marks: ',avg_marks)
+print('highest scored student: ',highest_scored_student)
+print('highest marks: ',highest_marks)
+
+#6TH PROBLEM SOLVING
+# Imagine you are developing a billing system for a supermarket. A customer purchases multiple products, and the cashier needs to generate the final bill.
+
+
+# Each tuple contains:
+
+# (Product Name, Price, Quantity)
+# Your tasks
+# 1. Display each product's name, price and quantity.
+# 2. Calculate the individual cost of each product (Price × Quantity).
+# 3. Calculate the final bill.
+# 4. Calculate the total number of items purchased (including quantities).
+# 5. Find the most expensive product based on its individual price.
+
+products = [
+    ("Laptop", 55000, 1),
+    ("Mouse", 500, 2),
+    ("Keyboard", 1200, 1),
+    ("Headphones", 2000, 2),
+    ("USB Cable", 300, 3)
+]
+cost=0
+final_bill=0
+total_no_ofitems_purchased=0
+highest_product=' '
+highest_cost=0
+for i in products:
+    product_name=i[0]
+    price=i[1]
+    quantity=i[2]
+    
+    print('prouct_name: ',product_name)
+    print('price: ',price)
+    print('quantity: ',quantity)
+    
+    cost=price*quantity
+    print('product_name: ',cost)
+        
+    final_bill+=cost
+    total_no_ofitems_purchased+=quantity
+    
+    if price>highest_cost:
+        highest_cost=price
+        highest_product=product_name
+print("final bill: ",final_bill)
+print('total no of items purchased: ',total_no_ofitems_purchased)
+print('Most expensive product:', highest_product)
+print('Highest individual price:', highest_cost)
