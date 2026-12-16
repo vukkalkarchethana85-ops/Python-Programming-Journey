@@ -370,3 +370,70 @@ print("final bill: ",final_bill)
 print('total no of items purchased: ',total_no_ofitems_purchased)
 print('Most expensive product:', highest_product)
 print('Highest individual price:', highest_cost)
+
+#7TH PROBLEM SOLVING
+
+# Your tasks:
+# 1. Display every employee's name and salary.
+# 2. Count employees earning more than ₹40,000.
+# 3. Calculate the total salary expenditure.
+# 4. Find the employee with the highest salary.
+employees = {
+    "Alice": 50000,
+    "Bob": 30000,
+    "Charlie": 65000,
+    "David": 40000,
+    "Eva": 25000
+}
+count=0
+total_salary_expenditure=0
+highest_salary=0
+highest_employee=''
+for key,value in employees.items():
+    print(key,value)
+    
+    total_salary_expenditure+=value
+    
+    
+    if value>40000:
+        count+=1
+        
+    if value>highest_salary:
+        highest_salary=value
+        highest_employee=key
+        
+print('employee who earn more than 40k:',count)
+print('total salary expenditure:',total_salary_expenditure)
+print('highest salary:',highest_salary)
+print('highest employee:',highest_employee)
+
+#8TH PROBLEM SOLVING
+# Your tasks:
+# 1. Display all products and their prices.
+# 2. Count products costing more than ₹5,000.
+# 3. Calculate the total inventory value.
+# 4. Find the cheapest product and its price.
+products = {
+    "Laptop": 55000,
+    "Mouse": 500,
+    "Keyboard": 1500,
+    "Monitor": 12000,
+    "Headphones": 2000
+}
+count=0
+total_inventory_value=0
+cheapest_product=''
+cheapest_price = float('inf')
+for key,value in products.items():
+    print(key,value)
+    total_inventory_value+=value
+    if value>5000:
+        count+=1
+        
+    if value<cheapest_price:
+        cheapest_price=value
+        cheapest_product=key
+print('product that cost more than 5k:',count)    
+print('total inventory cost:',total_inventory_value)
+print('cheapest price:',cheapest_price)
+print('cheapest product:',cheapest_product)
