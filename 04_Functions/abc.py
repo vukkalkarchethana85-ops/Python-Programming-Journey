@@ -70,3 +70,6 @@ marks = [80, 90, 70, 60, 100]
 
 result = calculate_average(marks)
 print("Average marks:", result)
+
+# - print()-> displays something.
+# - return->sends a value back from a function and ends its execution when reached.
